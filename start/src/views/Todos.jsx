@@ -24,9 +24,6 @@ export default function Todos() {
     fetchTodos()
   }, [])
 
-  const btnBase =
-    'btn-nb flex-1 py-4 text-base font-black tracking-wider';
-
   if (loading) {
     return (
       <div className="min-h-screen p-4 md:p-8 flex items-center justify-center">
