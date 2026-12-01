@@ -24,6 +24,9 @@ export default function Todos() {
     fetchTodos()
   }, [])
 
+  const btnBase =
+    'btn-nb flex-1 py-4 text-base font-black tracking-wider';
+
   if (loading) {
     return (
       <div className="min-h-screen p-4 md:p-8 flex items-center justify-center">
@@ -45,7 +48,7 @@ export default function Todos() {
             Error
           </div>
           <p className="text-base font-black text-black mb-2">{error}</p>
-          <button onClick={fetchTodos} className={`${btnBase} bg-amber-500 text-black active:bg-amber-400`}>
+          <button onClick={fetchTodos} className={`bg-amber-500 text-black active:bg-amber-400`}>
             Try Again
           </button>
         </div>

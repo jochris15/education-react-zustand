@@ -53,7 +53,7 @@ Step by step untuk menggunakan Zustand dalam aplikasi React:
         return <button onClick={increasePopulation}>one up</button>
     }
     ```
-4. **DevTools** (Optional): Zustand juga mendukung integrasi dengan [Redux DevTools](https://github.com/reduxjs/redux-devtools) untuk mempermudah debugging state. Dengan DevTools, kita dapat melihat perubahan state secara real-time dan melakukan time-travel debugging di browser. Untuk mengaktifkan DevTools, kita perlu menambahkan middleware `devtools` saat membuat store.
+4. **DevTools** (Optional): Zustand juga mendukung integrasi dengan Extension [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) untuk mempermudah debugging state. Dengan DevTools, kita dapat melihat perubahan state secara real-time dan melakukan time-travel debugging di browser. Untuk mengaktifkan DevTools, kita perlu menambahkan middleware `devtools` saat membuat store.
     ```js
     import { create } from 'zustand'
     import { devtools } from 'zustand/middleware'
@@ -68,9 +68,6 @@ Step by step untuk menggunakan Zustand dalam aplikasi React:
         }))
     )
     ```
-
-lalu kita dapat mengakses DevTools dengan install extension [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) di browser.
-
 5. **Immer Library** (Optional): Zustand juga mendukung penggunaan library [Immer](https://immerjs.github.io/immer/) untuk mempermudah pengelolaan state yang kompleks (nested). Dengan Immer, kita dapat mengubah state secara langsung tanpa perlu menggunakan spread operator atau membuat salinan state secara manual.
 
 - Install library Immer terlebih dahulu:
