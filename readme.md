@@ -14,7 +14,7 @@ Zustand memiliki beberapa keunggulan dibandingkan dengan library state managemen
 4. **Middleware Support**: Zustand mendukung penggunaan middleware, sehingga kita dapat menambahkan fitur tambahan seperti `immer`, `devtools`, dan lainnya.
 
 ## How to use Zustand?
-Dokumentasi [Zustand Quick Start](https://docs.pmnd.rs/zustand/getting-started/quick-start)
+Dokumentasi [Zustand Quick Start](https://zustand.docs.pmnd.rs/learn/getting-started/introduction.html)
 
 Step by step untuk menggunakan Zustand dalam aplikasi React:
 1. **Install Zustand**: install library Zustand 
